@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Leonel 👋
 
-<!--
-**labarca/labarca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer with experience in Angular, Java (Spring Boot), and cloud-based systems.  
+Currently working on distributed systems in the telecom industry.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Smart IoT Systems (ESP32, LoRa, low-power devices)
+- Solar-powered automation systems
+- Embedded + cloud integrations
+
+## 🧠 Tech Stack
+
+- Frontend: Angular, TypeScript
+- Backend: Java, Spring WebFlux
+- Cloud: AWS
+- Data: MongoDB, Redis
+- Messaging: Kafka, SQS
+- IoT: ESP32, LoRa
+
+## 📫 Contact
+
+- LinkedIn: ...
